@@ -1,0 +1,6 @@
+{
+  "name": "NovaBeat",
+  "description": "Studio musical IA moderne avec génération Gemini, éditeur audio multipiste, mode hors-ligne, thèmes personnalisables, catalogue de pistes populaires et partage social.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">NovaBeat</string>
+    <string name="tagline">Studio Musical IA &amp; Social</string>
+    <string name="nav_studio">Studio IA</string>
+    <string name="nav_catalog">Catalogue</string>
+    <string name="nav_editor">Éditeur</string>
+    <string name="nav_offline">Hors-ligne</string>
+    <string name="nav_themes">Thèmes</string>
+    <string name="cd_album_art">Pochette de la piste</string>
+    <string name="cd_play_pause">Lire ou mettre en pause</string>
+    <string name="cd_share_track">Partager la piste</string>
+    <string name="cd_download_offline">Télécharger pour écoute hors-ligne</string>
+    <string name="cd_like_track">Aimer la piste</string>
+    <string name="cd_edit_track">Ouvrir dans l\'éditeur audio</string>
+</resources>
